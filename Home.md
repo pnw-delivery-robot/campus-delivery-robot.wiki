@@ -1,13 +1,18 @@
 # Last-Mile Campus Delivery Robot
 
-A six-wheel rocker-bogie cart that carries food, school supplies and parcels between buildings at
+A bare-bones cart (two driven wheels, two casters, an open frame and a bucket: decision D-013) that carries food, school supplies and parcels between buildings at
 Purdue University Northwest (Hammond), first route **SULB → Calumet Hall**, no street crossing.
 MVP by May 2027: autonomous driving on one route, plus time-sensitive rerouting.
+
+**The goal:** a working robot that tries new technology in the open, documented well enough that anyone can see how it works.
+Read [the goal](https://github.com/pnw-delivery-robot/campus-delivery-robot/blob/main/docs/GOAL.md),
+[how the robot works](https://github.com/pnw-delivery-robot/campus-delivery-robot/blob/main/docs/how-it-works.md) and
+[the ideas we tested](https://github.com/pnw-delivery-robot/campus-delivery-robot/blob/main/docs/ideas/README.md).
 
 ## Start here
 
 1. [[Team and Roles]]: who owns what, which repo is yours
-2. [[Getting Started]]: install the sim on Linux, macOS or Windows
+2. [[Getting Started]]: the Unity simulator, and the ROS 2 environment for the real cart's code
 3. [[How We Work]]: issues, branches, the project log, the Discord `#goals` channel
 4. Your area: [[CAD Workflow]] · [[Simulation Workflow]] · [[Routing Interface]] · [[Research Goals]]
 
@@ -15,7 +20,7 @@ MVP by May 2027: autonomous driving on one route, plus time-sensitive rerouting.
 
 | Repo | What lives there |
 | --- | --- |
-| `campus-delivery-robot` | params (source of truth), build123d CAD, Gazebo sim, ROS 2 packages, project log |
+| `campus-delivery-robot` | params (source of truth), build123d CAD, the Unity simulator (Gazebo finalized at the tag `gazebo-final`), ROS 2 packages for the real cart, project log |
 | `rerouting` | Andre's adaptive time-sensitive rerouting (predictor, SUMO/TraCI) |
 | `perception` | detector training and evaluation, datasets tooling, blur tools |
 | `firmware` | motor controller and power-board firmware |
